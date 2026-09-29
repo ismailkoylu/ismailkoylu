@@ -19,15 +19,6 @@
 
 ---
 
-### Projeler
-
-1. **[ML Model Deployment Dashboard](link)**: Eğitilmiş ML modellerinin Streamlit ile web ortamına aktarılması.
-2. **[Real-Time Face Recognition](link)**: Canlı kamera akışı üzerinden gerçek zamanlı biyometrik analiz ve yüz tanıma.
-3. **[Encrypted Diary Vault](link)**: AES (Fernet) şifreleme ve OOP prensipleri kullanılarak geliştirilmiş güvenli veri yönetim uygulaması.
-4. **[World Happiness Data Analysis](link)**: Pandas ve Seaborn ile kapsamlı keşifsel veri analizi ve görselleştirme.
-5. **[Statistical Inference Modeling](link)**: Olasılık dağılımları ve hipotez testleri üzerine istatistiksel modelleme çalışması.
-
----
 
 ### Connect with Me
 
