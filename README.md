@@ -17,4 +17,4 @@
 
 ---
 
-![İsmail's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ismailkoylu&show_icons=true&theme=tokyonight)
+![İsmail's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismailkoylu&theme=tokyonight)
