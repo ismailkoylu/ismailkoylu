@@ -1,28 +1,18 @@
-# Hi there, I'm İsmail Köylü 👋
+# Hi there, I'm İsmail Köylü
 
 ### Artificial Intelligence and Data Engineering Student @ ITU
 
-İstanbul Teknik Üniversitesi'nde Yapay Zeka ve Veri Mühendisliği 2. sınıf öğrencisiyim. Veri bilimi, makine öğrenmesi ve otonom sistemler üzerine odaklanıyor; havacılık ve savunma sanayii teknolojilerine büyük ilgi duyuyorum.
-
-- **Eğitim:** İTÜ Yapay Zeka ve Veri Mühendisliği (GPA: 3.15)
-- **Şu an ne üzerine çalışıyorum:** Makine öğrenmesi, derin öğrenme ve veri mühendisliği üzerine öğrenim görüyor, araştırmalar yapıyorum.
-- **Öğreniyorum:** Derin öğrenme mimarileri,Model Yayına Alma (MLOps),Müzik Teknolojileri ve Yapay Zeka ve Savunma Sanayii Ekosistemi.
-- **İlgi Alanları:** Veri Bilimi ve Makine Öğrenmesi,Otonom Sistemler ve Robotik.
-
----
+İstanbul Teknik Üniversitesi Yapay Zeka ve Veri Mühendisliği 3. sınıf öğrencisiyim. Genel olarak makine öğrenmesi, veri mühendisliği ve büyük dil modeli (LLM) tabanlı ajan sistemleri geliştiriyorum. Özellikle finans teknolojileri (FinTech), finansal veri analizi ve metin-fiyat modelleme alanlarına ilgi duyuyor; bu doğrultuda yüksek hacimli zaman serisi verileri, müşteri analitiği ve finansal metinler üzerine uçtan uca projeler üretiyorum.
 
 ### Teknik
 
-- **Programlama Dilleri:** C++, Python, JavaScript, HTML, CSS
-- **Veri Bilimi & AI:** NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, TensorFlow
-- **Araçlar & Teknolojiler:** Git/GitHub, VS Code, Jupyter, Streamlit, SQL
-
----
-
+- **Diller:** Python, C++, C, C#, JavaScript, SQL, Dart, HTML/CSS
+- **AI & Veri Bilimi:** PyTorch, Scikit-learn, NumPy, Pandas, SciPy, LangChain, LangGraph, PuLP
+- **Backend & Araçlar:** FastAPI, DuckDB, Node.js, Apache ECharts, Streamlit, Git/GitHub
 
 ### Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/ismailkoylu](link)
+- **LinkedIn:** [linkedin.com/in/ismailkoylu](https://linkedin.com/in/ismailkoylu)
 - **Email:** ismailkooylu@gmail.com
 
 ---
