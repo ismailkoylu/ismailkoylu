@@ -6,9 +6,9 @@ I am a 3rd-year undergraduate student in Artificial Intelligence and Data Engine
 
 ### Tech Stack
 
-- **Languages:** Python, C++, C, C#, JavaScript, SQL, Dart, HTML/CSS
+- **Languages:** Python, C++, C, JavaScript, SQL, HTML/CSS
 - **AI & Data Science:** PyTorch, Scikit-learn, NumPy, Pandas, SciPy, LangChain, LangGraph, PuLP
-- **Backend & Tools:** FastAPI, DuckDB, Node.js, Apache ECharts, Streamlit, Git/GitHub
+- **Backend & Tools:** FastAPI, DuckDB, Apache ECharts, Streamlit, Git/GitHub
 
 ### Connect with Me
 
